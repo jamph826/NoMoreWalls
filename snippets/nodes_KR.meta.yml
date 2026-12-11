@@ -1,1 +1,25 @@
-proxies: []
+proxies:
+- name: 9|KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.180.202.251
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 11,12|韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.52
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
